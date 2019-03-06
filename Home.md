@@ -1,4 +1,3 @@
-Welcome to the Identify_Left_Turns_GIS wiki!
 This project is a part of the course titled Big Data Analytics 720. The course is conducted at Rochester Institute of Technology by [Dr. Thomas Kinsman](https://www.cs.rit.edu/~tbk/).
 
 # Inspiration
